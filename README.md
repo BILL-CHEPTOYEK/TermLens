@@ -46,7 +46,7 @@ LLM API (Claude / OpenAI)
 ## Project Structure
 ```
 termlens/
-├── termlens-extension/          # Chrome extension
+├── frontend/          # Chrome extension
 │   ├── src/
 │   │   ├── background/          # service worker, API calls
 │   │   ├── content/             # DOM extraction and detection
@@ -54,7 +54,7 @@ termlens/
 │   │   └── utils/               # lender list, message constants
 │   └── manifest.json            # Chrome extension config
 │
-├── termlens-api/                # Spring Boot backend
+├── backend/                # Spring Boot backend
 │   └── src/main/java/com/termlens/
 │       ├── controller/          # REST endpoints
 │       ├── service/             # business logic
@@ -63,8 +63,7 @@ termlens/
 │       ├── config/              # security, CORS, HTTP client
 │       └── exception/           # error handling
 │
-├── docker/
-│   └── Dockerfile               # API container
+├── Dockerfile               # API container
 │
 ├── docker-compose.yml           # production compose
 ├── docker-compose.dev.yml       # development compose
